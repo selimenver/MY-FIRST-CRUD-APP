@@ -1,0 +1,26 @@
+    <!DOCTYPE html>
+    <html lang="tr">
+    <head>
+        <meta charset="UTF-8">
+        <title>User Manager</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+    <h1>User managere hoş geldiniz</h1>
+
+    <div class="textContainers">
+        <textarea id="name" placeholder="adını gir"></textarea>
+        <textarea id="age" placeholder="yaş gir"></textarea>
+        <textarea id="index" placeholder="id gir"></textarea>
+    </div>
+
+    <div class="buttonContainers">
+        <button class="addUsers" onclick="addUser()">kullanıcıları ekle</button>
+        <button class="showUsers" onClick="showUsers()">Kullanıcıları göster  (index opsiyonel)</button>
+        <button class="updateUsers" onclick="updateUsers()">Kullanıcıyı güncelle (index)</button>
+        <button class ="deleteUsers" onclick="deleteUsers()">Kullanıcıyı sil (index)</button>
+    </div>
+    <footer class="credit">selim User Manager</footer>
+    <script src="script.js"></script>
+    </body>
+    </html>

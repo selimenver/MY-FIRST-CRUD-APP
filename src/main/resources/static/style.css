@@ -1,0 +1,50 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1{
+    color: #b81f50;
+}
+
+.textContainers{
+    display: flex;
+    gap:15px;
+    align-items: center;
+}
+.credit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #b81f50;
+    font-size: 30px;
+    font-family: Verdana, sans-serif;
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+
+    background-color: white;
+    border: 5px solid #b81f50;
+    border-radius: 15px;
+}
+
+textarea{
+    background-color: paleturquoise;
+    margin-bottom: 15px;
+}
+
+.buttonContainers {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+button {
+    background-color: chartreuse;
+    color: black;
+    padding: 10px 25px;
+    border: 1px solid grey;
+    border-radius: 6px;
+    cursor: pointer;
+}
