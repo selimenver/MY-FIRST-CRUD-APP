@@ -1,4 +1,4 @@
-package org.selim.siteseysi;
+package org.selim.siteseysi.entities;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.PositiveOrZero;

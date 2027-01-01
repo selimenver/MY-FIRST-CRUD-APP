@@ -2,10 +2,9 @@
 
     import jakarta.validation.Valid;
     import org.selim.siteseysi.services.UserService;
-    import org.selim.siteseysi.User;
-    import org.springframework.http.HttpStatus;
+    import org.selim.siteseysi.entities.User;
     import org.springframework.web.bind.annotation.*;
-    import org.springframework.web.server.ResponseStatusException;
+
     import java.util.List;
 
     @RestController

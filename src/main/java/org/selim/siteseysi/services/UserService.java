@@ -1,12 +1,11 @@
 package org.selim.siteseysi.services;
 
-import org.selim.siteseysi.User;
+import org.selim.siteseysi.entities.User;
 import org.selim.siteseysi.repositories.UserRepository;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.web.server.ResponseStatusException;
 
-import java.util.ArrayList;
 import java.util.List;
 
 @Service
