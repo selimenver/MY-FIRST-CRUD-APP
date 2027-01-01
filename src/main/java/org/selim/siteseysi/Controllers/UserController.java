@@ -1,5 +1,6 @@
     package org.selim.siteseysi.Controllers;
 
+    import jakarta.validation.Valid;
     import org.selim.siteseysi.services.UserService;
     import org.selim.siteseysi.User;
     import org.springframework.http.HttpStatus;
@@ -26,11 +27,11 @@
         }
 
         @PutMapping("/user/{id}")
-        public User Updateuser(@PathVariable int id, @RequestBody User user) {
+        public User Updateuser(@PathVariable int id, @Valid @RequestBody User user) {
             return service.updateUser(id,user);
         }
         @PostMapping("/user")
-        public User MakeUser(@RequestBody User user){
+        public User MakeUser(@Valid @RequestBody User user){
             return service.createUser(user);
         }
         @DeleteMapping("/user/{id}")
